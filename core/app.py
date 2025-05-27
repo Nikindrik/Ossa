@@ -2,6 +2,7 @@ from flask import Flask, jsonify, request
 from prettytable import PrettyTable
 
 from lexer import LexicalAnalyzer
+from semantic_analyzer import SemanticAnalyzer
 from syntax_analyzer import SyntaxAnalyzer
 
 app = Flask(__name__)
@@ -55,6 +56,14 @@ def analyze_code():
     except Exception as e:
         response["syntax"] = f"Syntax error: {str(e)}"
         return jsonify(response)
+    
+    # Семантический анализ
+    try:
+        analyzer = SemanticAnalyzer(tokens)
+        result = analyzer.analyze()
+        response["semantic"] = result
+    except Exception as e:
+        response["semantic"] = f"Semantic error: {str(e)}"
 
     return jsonify(response)
 
