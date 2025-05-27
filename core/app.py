@@ -56,7 +56,7 @@ def analyze_code():
     except Exception as e:
         response["syntax"] = f"Syntax error: {str(e)}"
         return jsonify(response)
-    
+
     # Семантический анализ
     try:
         analyzer = SemanticAnalyzer(tokens)
