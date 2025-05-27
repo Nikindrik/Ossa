@@ -1,0 +1,6 @@
+[project]
+name = "ossa-core"
+version = "0.1.0"
+description = "Parser core and REST API"
+requires-python = ">=3.11"
+dependencies = []

@@ -21,20 +21,17 @@ code-analyzer/
 │   ├── lexer.py                  # Lexical analyzer (finite automata)
 │   ├── syntax_analyzer.py        # CFG-based parser
 │   ├── semantic_analyzer.py      # Type/scope validation
-│   ├── codegen.py                # Target code generator
 │   ├── Dockerfile                # Containerization
+│   ├── pyproject.toml
 │   └── requirements.txt          # Python dependencies
 │
 ├── client/                       # Frontend (GUI)
 │   ├── main.py                   # Tkinter-based interface
+│   ├── pyproject.toml
 │   └── requirements.txt          # Client dependencies
 │
-├── docs/                         # Documentation
-│   └── manual.md                 # User/developer guide
-│
 ├── grammar/                      # Formal grammar specs
-│   ├── lexical_rules.md          # Token definitions
-│   └── syntax_rules.md           # CFG productions
+│   └── README.md
 │
 └── tests/                        # Unit/integration tests
     ├── test_lexer.py             # Lexer test cases
