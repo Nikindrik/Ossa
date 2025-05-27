@@ -3,4 +3,7 @@ name = "ossa-core"
 version = "0.1.0"
 description = "Parser core and REST API"
 requires-python = ">=3.11"
-dependencies = []
+dependencies = [
+    "flask>=3.1.1",
+    "prettytable>=3.16.0",
+]

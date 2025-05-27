@@ -16,7 +16,7 @@ A compiler-like tool that translates pseudocode into executable code (or another
 ## 🛠️ Project Structure
 ```bash
 code-analyzer/
-├── server/                       # Backend (Analysis Core)
+├── core/                         # Backend and Analysis Core
 │   ├── app.py                    # Flask REST API
 │   ├── lexer.py                  # Lexical analyzer (finite automata)
 │   ├── syntax_analyzer.py        # CFG-based parser
