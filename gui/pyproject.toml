@@ -1,0 +1,8 @@
+[project]
+name = "ossa-gui"
+version = "0.1.0"
+description = "GUI client for Ossa"
+requires-python = ">=3.11"
+dependencies = [
+    "requests>=2.32.3",
+]
